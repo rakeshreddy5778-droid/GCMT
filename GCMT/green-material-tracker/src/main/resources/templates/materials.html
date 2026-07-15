@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>🌿 GCMT | Green Construction Material Tracker</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(to right, #f0fff4, #d9fbe8);
+        }
+        .card {
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: scale(1.03);
+        }
+        footer {
+            background: #198754;
+            color: white;
+        }
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 1.4rem;
+        }
+        .badge {
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+
+<body>
+<header class="navbar navbar-expand-lg navbar-dark bg-success px-4">
+    <a class="navbar-brand text-white" href="/">
+        <img th:src="@{/images/logo.png}" alt="GCMT Logo" width="35" height="35" class="me-2 rounded-circle">
+        GCMT
+    </a>
+    <div class="ms-auto">
+        <a href="/" class="nav-link text-white">Home</a>
+        <a href="/compare" class="nav-link text-white">Compare</a>
+        <a href="/admin" class="nav-link text-white">Admin</a>
+    </div>
+</header>
+
+<section class="container mt-5">
+    <h1 class="text-center mb-4 fw-bold text-success">Build Sustainably with Eco-Friendly Materials</h1>
+    <p class="text-center text-muted mb-5">Compare traditional and green materials to make informed, sustainable construction choices.</p>
+
+    <!-- 🔍 Search and Filters Row -->
+    <div class="d-flex flex-wrap justify-content-center mb-4 gap-3">
+
+        <!-- Search -->
+        <form class="d-flex" method="get" action="/materials/search">
+            <input type="text" name="q" placeholder="Search materials..." class="form-control me-2" style="width: 300px;">
+            <button class="btn btn-success">Search</button>
+        </form>
+
+        <!-- Type Filter -->
+        <form method="get" action="/materials/filterType">
+            <select name="type" class="form-select" onchange="this.form.submit()">
+                <option value="All">All Types</option>
+                <option value="Traditional">Traditional</option>
+                <option value="Green">Green</option>
+            </select>
+        </form>
+
+        <!-- Category Filter -->
+        <form method="get" action="/materials/filterCategory">
+            <select name="category" class="form-select" onchange="this.form.submit()">
+                <option value="All">All Categories</option>
+                <option value="Cement">Cement & Concrete</option>
+                <option value="Bricks">Bricks & Blocks</option>
+                <option value="Steel">Steel & Metal</option>
+                <option value="Insulation">Insulation</option>
+                <option value="Roofing">Roofing</option>
+            </select>
+        </form>
+    </div>
+
+    <!-- 🧱 Material Cards -->
+    <div class="row g-4">
+        <div class="col-md-4" th:each="m : ${materials}">
+            <div class="card shadow-lg border-0 h-100">
+                <img th:src="@{'/images/' + ${m.imageFilename}}" class="card-img-top" alt="Material Image" style="height: 220px; object-fit: cover;">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold" th:text="${m.name}">Material Name</h5>
+                    <span class="badge bg-success" th:if="${m.type == 'Green'}">Green Material</span>
+                    <span class="badge bg-secondary" th:if="${m.type == 'Traditional'}">Traditional Material</span>
+                    <hr>
+                    <p class="card-text">
+                        <strong>Category:</strong> <span th:text="${m.category}"></span><br>
+                        <strong>Eco Score:</strong> <span th:text="${m.ecoScore}"></span>/100<br>
+                        <strong>Price:</strong> ₹<span th:text="${m.costPerUnit}"></span> per <span th:text="${m.unit}"></span><br>
+                        <strong>Durability:</strong> <span th:text="${m.durability}"></span><br>
+                        <strong>Rating:</strong> ⭐<span th:text="${m.rating}"></span>/5<br>
+                        <strong>Supplier:</strong> <span th:text="${m.supplier}"></span>
+                    </p>
+                    <a th:href="${m.buyLink}" target="_blank" class="btn btn-success w-100">🛒 Buy Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="text-center py-4 mt-5">
+    <h5>🌿 GCMT - Green Construction Material Tracker</h5>
+    <p>Promoting sustainable construction through informed material choices.</p>
+    <p>Email: info@gcmt.com | Phone: +91-9876543200</p>
+    <p class="mb-0">© 2025 GCMT. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

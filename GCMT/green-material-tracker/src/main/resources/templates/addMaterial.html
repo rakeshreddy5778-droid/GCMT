@@ -1,0 +1,27 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Add / Edit Material</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<div class="container py-4">
+    <h4 th:text="${material != null ? 'Edit Material' : 'Add Material'}"></h4>
+    <form th:action="${material != null ? '/admin/update' : '/admin/add'}" method="post">
+        <input type="hidden" name="id" th:value="${material != null ? material.id : 0}" />
+        <div class="mb-2"><input class="form-control" name="name" placeholder="Name" th:value="${material != null ? material.name : ''}" required/></div>
+        <div class="mb-2"><input class="form-control" name="category" placeholder="Category" th:value="${material != null ? material.category : ''}"/></div>
+        <div class="mb-2"><input class="form-control" name="substituteFor" placeholder="Substitute For" th:value="${material != null ? material.substituteFor : ''}"/></div>
+        <div class="mb-2 row">
+            <div class="col"><input class="form-control" name="costPerUnit" placeholder="Cost per unit" th:value="${material != null ? material.costPerUnit : ''}" required/></div>
+            <div class="col"><input class="form-control" name="unit" placeholder="Unit (e.g., per m3)" th:value="${material != null ? material.unit : ''}"/></div>
+        </div>
+        <div class="mb-2"><input class="form-control" name="ecoScore" placeholder="Eco Score (1-10)" th:value="${material != null ? material.ecoScore : '5'}"/></div>
+        <div class="mb-2"><textarea class="form-control" name="envBenefit" placeholder="Environmental benefits" th:text="${material != null ? material.envBenefit : ''}"></textarea></div>
+        <div class="mb-2"><input class="form-control" name="supplier" placeholder="Supplier" th:value="${material != null ? material.supplier : ''}"/></div>
+        <div class="mb-2"><input class="form-control" name="availability" placeholder="Availability" th:value="${material != null ? material.availability : ''}"/></div>
+        <button class="btn btn-success">Save</button>
+    </form>
+</div>
+</body>
+</html>

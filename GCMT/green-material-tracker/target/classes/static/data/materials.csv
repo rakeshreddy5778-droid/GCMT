@@ -1,0 +1,71 @@
+name,category,substitute_for,cost_per_unit,unit,eco_score,strength,durability,env_benefit,availability,supplier,rating,image_filename,buy_link
+Fly Ash Bricks,Masonry,Clay Bricks,2200,per 1000 bricks,82,High,High,Lowers clay use and CO2 emissions,Available,GreenBricks Pvt Ltd,4.6,product-001.jpg,https://supplier.example/greenbricks
+Clay Bricks,Masonry,Traditional clay bricks,1800,per 1000 bricks,3,Medium,Medium,High clay extraction and firing emissions,Available,BricksCo,3.2,product-002.jpg,https://supplier.example/claybricks
+Geopolymer Concrete,Concrete,Ordinary Portland Cement,5200,per m3,9,High,High,Significantly lower embodied CO2 vs OPC,Limited,GeoBuild Labs,4.7,Plywood Panels,https://supplier.example/geopolymer
+OPC Concrete,Concrete,Concrete (OPC),4500,per m3,2,High,High,High embodied CO2 from clinker,Available,StandardCement,2.1,product-004.jpg,https://supplier.example/opc
+Recycled Concrete Aggregate,Aggregate,Natural aggregate,3600,per ton,8,High,High,Uses demolished concrete and reduces quarrying,Available,EcoAggregate Co,4.3,product-005.jpg,https://supplier.example/recycledagg
+Natural Aggregate,Aggregate,Quarried aggregate,3000,per ton,3,High,High,Mining causes habitat loss & energy use,Available,QuarrySupplies,3,product-006.jpg,https://supplier.example/aggregate
+Bamboo Reinforced Panels,Timber Panels,Timber/Steel panels,950,per m2,8,Medium-High,Good,"Rapidly renewable, low embodied energy",Seasonal,BambooWorks,4.2,product-007.jpg,https://supplier.example/bamboo
+Plywood Panels,Timber Panels,Traditional plywood,1200,per m2,4,Medium,Medium,Uses hardwood and adhesives,Available,WoodWorks,3.5,product-008.jpg,https://supplier.example/plywood
+Hempcrete Blocks,Insulation,Clay blocks,2400,per m3,9,Low,Good,Carbon negative potential and insulation,Limited,HempBuild Co,4.5,product-009.jpg,https://supplier.example/hempcrete
+Clay Blocks,Blocks,Traditional clay blocks,2000,per m3,4,Medium,Medium,High firing emissions,Available,ClayMakers,3.1,product-010.jpg,https://supplier.example/clayblocks
+Ferrock,Concrete Alternative,Steel slag cement,4800,per ton,8,High,High,Utilizes industrial waste and sequesters CO2,Limited,FerroTech,4.2,product-011.jpg,https://supplier.example/ferrock
+Portland Cement,Concrete,Cement (OPC),4200,per ton,2,High,High,High CO2 footprint from calcination,Available,CementCorp,2,product-012.jpg,https://supplier.example/portland
+Reclaimed Timber,Timber,New timber,4500,per m3,8,Medium-High,Good,Reuses existing timber reducing deforestation,Available,ReclaimWood,4.4,product-013.jpg,https://supplier.example/reclaimedtimber
+New Hardwood,Timber,New timber,7000,per m3,3,High,High,Harvesting reduces forests,Available,TimberMart,3.1,product-014.jpg,https://supplier.example/hardwood
+Recycled Plastic Lumber,Decking,New timber lumber,1800,per m3,7,Medium,High,Uses waste plastics & low maintenance,Available,PlasticDecks,4.1,product-015.jpg,https://supplier.example/plasticlumber
+Pressure Treated Timber,Decking,New timber,1600,per m3,3,Medium,Medium,Uses chemicals & regular maintenance,Available,TimberCenter,2.8,product-016.jpg,https://supplier.example/pttimber
+Cork Flooring,Floors,Vinyl/laminate,650,per m2,8,Medium,Good,Renewable bark product; good insulation,Available,CorkHouse,4.3,product-017.jpg,https://supplier.example/cork
+Vinyl Flooring,Floors,Plastic flooring,400,per m2,2,Low,Medium,Fossil-based and non-biodegradable,Available,FloorMart,2,product-018.jpg,https://supplier.example/vinyl
+Cellulose Insulation,Insulation,Glass wool,180,per m2,8,Low,Good,"Recycled paper insulation, low embodied energy",Available,InsulateCo,4,product-019.jpg,https://supplier.example/cellulose
+Glass Wool Insulation,Insulation,Fibreglass wool,150,per m2,4,Low,Good,Energy in production; synthetic,Available,InsulationPro,3,product-020.jpg,https://supplier.example/glasswool
+Sheep Wool Insulation,Insulation,Glass wool,220,per m2,9,Low,Good,"Renewable, breathable and carbon storing",Limited,SheepFiber,4.5,product-021.jpg,https://supplier.example/wool
+Polyurethane Foam,Insulation,PU foam,140,per m2,3,Low,Good,Petrochemical based,Available,FoamIns,2.2,product-022.jpg,https://supplier.example/puf
+Permeable Pavers,Paving,Conventional paving,650,per m2,8,High,High,Reduces runoff and recharges groundwater,Available,GreenPave,4.1,product-023.jpg,https://supplier.example/permeable
+Impermeable Pavers,Paving,Standard paving,450,per m2,2,High,High,Increases surface runoff,Available,PaveWorks,2.4,product-024.jpg,https://supplier.example/impermeable
+Porous Asphalt,Roading,Standard asphalt,720,per m2,7,High,High,Improves infiltration and reduces heat island,Available,AsphaltPro,4,product-025.jpg,https://supplier.example/porousasphalt
+Standard Asphalt,Roading,Standard asphalt,600,per m2,2,High,High,High emissions and heat retention,Available,AsphaltCo,2.1,product-026.jpg,https://supplier.example/standardasphalt
+Green Roof System,Roofing,Traditional roof tiles,1200,per m2,9,Low,Good,"Adds insulation, biodiversity & stormwater benefits",Limited,GreenRoofers,4.7,product-027.jpg,https://supplier.example/greenroof
+Clay Roof Tiles,Roofing,Standard roof,800,per m2,4,Medium,High,Heavy & energy in firing,Available,RoofTilesInc,3,product-028.jpg,https://supplier.example/claytiles
+Solar Roof Tiles,Energy,Conventional roof + PV,10000,per unit,9,High,High,Generates on-site renewable energy,Limited,SolarTiles Co,4.8,product-029.jpg,https://supplier.example/solartiles
+Standard Roof Tiles,Roofing,Roof tiles,3000,per 100 tiles,3,High,High,No generation capability,Available,RoofSupply,2.8,product-030.jpg,https://supplier.example/standardrooftiles
+Low-VOC Paints,Finishes,Standard paints,180,per litre,9,Low,Medium,Low volatile organic compounds for indoor air quality,Available,GreenPaints,4.2,product-031.jpg,https://supplier.example/lowvoc
+Standard Paints,Finishes,Oil paint,120,per litre,3,Low,Medium,Higher VOCs harming indoor air,Available,PaintMart,2.7,product-032.jpg,https://supplier.example/standardpaint
+Recycled Glass Aggregate,Aggregate,Crushed stone,3400,per ton,8,High,High,"Recycles glass to aggregate, prevents landfill",Available,GlassAgg Ltd,4,product-033.jpg,https://supplier.example/glassagg
+Crushed Stone,Aggregate,Natural crushed stone,3000,per ton,3,High,High,Quarrying impacts,Available,StoneSupply,3.1,product-034.jpg,https://supplier.example/crushedstone
+Bio-based Adhesives,Adhesives,Formaldehyde adhesives,220,per litre,8,Low,Medium,Lower toxicity and renewable feedstock,Available,BioAdhesives,4.1,product-035.jpg,https://supplier.example/bioadhesive
+Formaldehyde Adhesive,Adhesives,Traditional adhesive,90,per litre,2,Low,Medium,Toxic VOCs and health risks,Available,GlueCo,2,product-036.jpg,https://supplier.example/formaldehyde
+Thermally Broken Windows,Glazing,Standard aluminum windows,8800,per unit,8,High,High,Better insulation reduces heating demand,Available,WindowPro,4.3,product-037.jpg,https://supplier.example/thermbroken
+Standard Aluminum Windows,Glazing,Aluminum windows,5200,per unit,3,Medium,Medium,High thermal bridging,Available,WindowsInc,2.5,product-038.jpg,https://supplier.example/aluwindows
+Rainwater Harvest Tank,Water Systems,Municipal water,15000,per unit,8,High,High,Captures rainwater for reuse,Available,RainCatch,4.4,product-039.jpg,https://supplier.example/rainwater
+Municipal Water System,Water Systems,City water,0,per unit,1,,,Requires treated supply,Available,WaterWorks,1,product-040.jpg,https://supplier.example/municipalwater
+Greywater Recycling Kit,Water Systems,Sewer disposal,8500,per unit,8,High,High,Recycles household water for non-potable use,Limited,GreyKit Ltd,4.2,product-041.jpg,https://supplier.example/greywater
+Conventional Plumbing,Water Systems,Standard plumbing,2000,per unit,2,High,High,No recycling features,Available,PlumbSupply,2.2,product-042.jpg,https://supplier.example/standardplumb
+LED Lighting Fixtures,Electrical,Incandescent lighting,420,per unit,9,Low,High,Low energy use and long life,Available,LedLights Co,4.6,product-043.jpg,https://supplier.example/leds
+Incandescent Bulb,Electrical,Old bulb,40,per unit,1,Low,Low,Very inefficient and short life,Available,BulbMart,1.2,product-044.jpg,https://supplier.example/incandescent
+Energy Efficient HVAC,HVAC,Standard HVAC,180000,per unit,8,High,High,Significant energy savings over life,Limited,HVACPro,4.5,product-045.jpg,https://supplier.example/efficienthvac
+Standard HVAC,HVAC,Conventional HVAC,120000,per unit,3,High,High,Less efficient,Available,HVACCo,2.4,product-046.jpg,https://supplier.example/standardhvac
+Smart Thermostat,Controls,Standard thermostat,5200,per unit,8,Low,Medium,Optimizes energy use and saves heating/cooling,Available,SmartHome Inc,4.4,product-047.jpg,https://supplier.example/smartthermo
+Standard Thermostat,Controls,Manual thermostat,800,per unit,2,Low,Medium,No optimization features,Available,ThermoCo,2,product-048.jpg,https://supplier.example/thermostat
+Low-embodied Carbon Cement (Limestone Calcined Clay) ,Cement,OPC Cement,3900,per ton,8,High,High,Lower clinker content reduces CO2,Limited,LowCarbonCem,4.3,product-049.jpg,https://supplier.example/lowcarboncement
+OPC Cement, Cement,Traditional Cement,4200,per ton,2,High,High,High embodied emissions,Available,CementCorp,2.1,product-050.jpg,https://supplier.example/opccement
+Alkali-Activated Binder,Concrete,OPC,5000,per ton,8,High,High,Uses industrial by-products; lower emissions,Limited,AlkaliBinders,4.2,product-051.jpg,https://supplier.example/alkali
+Conventional Binder,Concrete,OPC,4200,per ton,2,High,High,High CO2,Available,BindersInc,2,product-052.jpg,https://supplier.example/conventionalbinder
+Rammed Earth Blocks,Masonry,Concrete blocks,1600,per m3,8,Medium,High,Locally sourced earth; low embodied energy,Seasonal,RammedEarth Co,4,product-053.jpg,https://supplier.example/rammedearth
+Concrete Blocks,Masonry,Concrete blocks,2100,per m3,3,High,High,Energy for cement production,Available,BlockWorks,3,product-054.jpg,https://supplier.example/concreteblocks
+Straw Bale Panels,Insulation,Standard wall insulation,1200,per m2,8,Low,Medium,Very low embodied energy; renewable,Limited,StrawBuild,4.1,product-055.jpg,https://supplier.example/strawbale
+Standard Wall Insulation,Insulation,Mineral wool,900,per m2,3,Low,Medium,Synthetic materials with more embodied energy,Available,MineralWool Co,2.5,product-056.jpg,https://supplier.example/mineralwool
+Recycled Steel,Structural Steel,New steel,6200,per ton,7,High,High,Uses scrap steel reducing mining,Available,SteelRecycled,4,product-057.jpg,https://supplier.example/recycledsteel
+New Mild Steel,Structural Steel,New steel,7000,per ton,3,High,High,Mining ore and energy intensive,Available,SteelMills,2.6,product-058.jpg,https://supplier.example/newsteel
+Composite Decking (Recycled),Decking,New timber decking,1900,per m2,7,High,High,"Recycled plastics & wood fiber, low maintenance",Available,CompositeDecks,4.1,product-059.jpg,https://supplier.example/compositedeck
+Tropical Hardwood Decking,Decking,Hardwood decking,3200,per m2,3,High,High,Deforestation concerns,Limited,HardwoodCo,2.9,product-060.jpg,https://supplier.example/hardwooddeck
+Green Seal Certified Sealants,Sealants,Standard sealants,250,per litre,8,Low,Medium,Lower VOCs and eco-friendly formulations,Available,GreenSealants,4,product-061.jpg,https://supplier.example/greenseal
+Standard Sealants,Sealants,General-purpose sealant,100,per litre,2,Low,Medium,Higher VOCs,Available,SealantPro,2,product-062.jpg,https://supplier.example/standardsealants
+Bio-based Insulation Boards,Boards,Polystyrene boards,1400,per m2,8,Medium,Good,Made from plant-based binders,Available,BioBoards,4.2,product-063.jpg,https://supplier.example/bioboards
+EPS Foam Boards,Boards,Polystyrene insulation,900,per m2,2,Low,Good,Petrochemical based,Available,FoamBoards,2.2,product-064.jpg,https://supplier.example/epsfoam
+Prefabricated Modular Panels,Construction,System-built panels,42000,per unit,8,High,High,Less waste on site & faster build,Available,ModuBuild,4.5,product-065.jpg,https://supplier.example/modular
+Traditional Site-built Walls,Construction,Site-built wall,30000,per unit,3,High,High,More site waste and longer schedule,Available,SiteConstruct,2.8,product-066.jpg,https://supplier.example/sitewalls
+Green Waterproof Membrane,Roofing,Traditional membrane,500,per m2,7,High,High,"Long-life, recyclable membranes available",Available,MembraneCo,4,product-067.jpg,https://supplier.example/greenmembrane
+Standard Bitumen Membrane,Roofing,Traditional membrane,380,per m2,2,High,High,Petroleum-based,Available,BitumenSup,2,product-068.jpg,https://supplier.example/bitumen
+Recycled Rubber Shockpads,Playgrounds,Rubber pads,220,per m2,8,High,Good,Recycled tyre rubber reduces waste,Available,RubberReclaim,4.1,product-069.jpg,https://supplier.example/recycledrubber
+New Rubber Pads,Playgrounds,Rubber pads,180,per m2,3,Medium,Good,Uses new polymer,Available,PlaySup,2.5,product-070.jpg,https://supplier.example/newrubber
